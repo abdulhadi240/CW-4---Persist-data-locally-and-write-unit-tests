@@ -1,0 +1,27 @@
+name: todo_app
+description: A Flutter ToDo List app using shared_preferences for persistence.
+# Student: Abdul Hadi Arbi | ID: 20k1069
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mockito: ^5.4.4
+  build_runner: ^2.4.12
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
